@@ -1,0 +1,10 @@
+<h1 class="text-center">Products</h1>
+<div class="products-container">
+
+    @for (item of products; track item.id) {
+        <app-card [product]="item"></app-card>
+    } @empty {
+        <li>There are no items.</li>
+    }+
+
+</div>

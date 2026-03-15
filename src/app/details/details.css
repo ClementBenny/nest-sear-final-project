@@ -1,0 +1,141 @@
+.product-page {
+  min-height: 80vh; 
+  padding: 60px 40px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.product-card {
+  width: 1200px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 300px;
+  gap: 30px;
+}
+
+.image-container {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-container img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.product-info {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+}
+
+.category {
+  font-size: 14px;
+  color: #777;
+  text-transform: capitalize;
+}
+
+.rating {
+  font-size: 15px;
+  color: #444;
+}
+
+.description {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.price-rating {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: fit-content;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #a1b455;
+}
+
+.price-rating .rating {
+  font-size: 14px;
+}
+
+.cart-btn {
+  background: #bbb947;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.cart-btn:hover {
+  background: #a1b455;
+}
+
+@media (max-width: 1000px) {
+  .product-card {
+    grid-template-columns: 1fr;
+  }
+
+  .price-rating {
+    order: 3;
+  }
+}
+
+.buy-box {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: fit-content;
+}
+
+.stock {
+  color: green;
+  font-weight: 500;
+}
+
+.buy-btn {
+  background: #a1b455;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.buy-btn:hover {
+  background: #8fa244;
+}

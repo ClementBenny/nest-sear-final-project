@@ -1,0 +1,59 @@
+<div class="product-page">
+
+  <div class="product-card">
+
+    <div class="image-container">
+      <img src="{{productsdetails.image}}" alt="{{productsdetails.title}}">
+    </div>
+
+    <div class="product-info">
+
+      <h1 class="title">
+        {{productsdetails.title}}
+      </h1>
+
+      <p class="category">
+        Category: {{productsdetails.category}}
+      </p>
+
+      <p class="rating">
+        ⭐ {{productsdetails.rating.rate}}
+        ({{productsdetails.rating.count}} reviews)
+      </p>
+
+      <hr>
+
+      <p class="description">
+        {{productsdetails.description}}
+      </p>
+
+    </div>
+
+    <div class="buy-box">
+
+      <div class="price">
+        ${{productsdetails.price}}
+      </div>
+
+      <p class="rating">
+        ⭐ {{productsdetails.rating.rate}}
+        ({{productsdetails.rating.count}} ratings)
+      </p>
+
+      <p class="stock">
+        In Stock
+      </p>
+
+      <button class="cart-btn">
+        Add to Cart
+      </button>
+
+      <button class="buy-btn">
+        Buy Now
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

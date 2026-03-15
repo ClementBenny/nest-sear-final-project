@@ -1,0 +1,53 @@
+.faq-container{
+    max-width:900px;
+    margin:80px auto;
+    padding:0 20px;
+}
+
+.faq-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    font-weight:700;
+    color:#bbb947;
+}
+
+.custom-accordion .accordion-item{
+    border:none;
+    margin-bottom:15px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.custom-accordion .accordion-button{
+    background:#f8f8f8;
+    font-weight:600;
+    font-size:16px;
+    color:#333;
+    padding:18px;
+    transition:0.3s;
+}
+
+.custom-accordion .accordion-button:not(.collapsed){
+    background:#bbb947;
+    color:white;
+}
+
+.custom-accordion .accordion-button:hover{
+    background:#a1b455;
+    color:white;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.custom-accordion .accordion-body{
+    background:#ffffff;
+    font-size:16px;
+    font-weight:500;
+    line-height:1.8;
+    color:#333;
+    border-top:2px solid #bbb947;
+}
