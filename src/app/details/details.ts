@@ -1,25 +1,33 @@
-import { Component } from '@angular/core';
-import { ApiService } from '../api-service';
-import { ChangeDetectorRef } from '@angular/core';
+import { Component, OnInit, inject, ChangeDetectorRef } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { ApiService } from '../api-service';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-details',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './details.html',
-  styleUrl: './details.css',
+  styleUrl: './details.css'
 })
-export class Details {
-  productsdetails: any;
-  id: number = 0;
-
-  constructor(private apiService: ApiService,private cdr: ChangeDetectorRef,private route: ActivatedRoute) {}
+export class Details implements OnInit {
+  private route = inject(ActivatedRoute);
+  private apiService = inject(ApiService);
+  private cdr = inject(ChangeDetectorRef);
+  
+  recipe: any;
 
   ngOnInit() {
-    this.id = this.route.snapshot.params['id'];
-    this.apiService.getProductsdetails(this.id).subscribe((data: any) => {
-      this.productsdetails = data;
-      this.cdr.markForCheck();
-    });
+    const id = this.route.snapshot.paramMap.get('id');
+    if (id) {
+      this.apiService.getRecipeById(+id).subscribe((data) => {
+        this.recipe = data;
+        this.cdr.markForCheck();
+      });
+    }
+  }
+
+  printRecipe() {
+    window.print();
   }
 }

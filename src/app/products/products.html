@@ -1,10 +1,8 @@
-<h1 class="text-center">Products</h1>
+<h1 class="text-center">Recipe Collection</h1>
 <div class="products-container">
-
     @for (item of products; track item.id) {
         <app-card [product]="item"></app-card>
     } @empty {
-        <li>There are no items.</li>
-    }+
-
+        <p class="text-center">No recipes found.</p>
+    }
 </div>

@@ -1,15 +1,13 @@
 import { Routes } from '@angular/router';
 import { Home } from './home/home';
-import { Contact } from './contact/contact';
 import { Products } from './products/products';
 import { Details } from './details/details';
-
+import { Contact } from './contact/contact';
 
 export const routes: Routes = [
     { path: '', component: Home },
-    { path: 'contact', component: Contact },
     { path: 'products', component: Products },
-    { path: 'products/:id', component: Details }
-
-    
+    { path: 'products/:id', component: Details },
+    { path: 'contact', component: Contact },
+    { path: '**', redirectTo: '' }
 ];

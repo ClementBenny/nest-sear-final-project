@@ -1,59 +1,101 @@
-.container{
-    margin-top: 40px;
-    gap: 25px;
-}
-
-.card{
+.card {
     border: none;
-    border-radius: 12px;
+    border-radius: 1rem;
     overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.card:hover{
-    transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-}
-
-.card-img-top{
-    height: 220px;
-    object-fit: contain;
-    padding: 20px;
-    background: #fafafa;
-}
-
-.card-body{
+    background-color: #FAF9F6;
+    transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1);
     display: flex;
     flex-direction: column;
 }
 
-.card-title{
-    font-size: 16px;
-    font-weight: 600;
-    min-height: 45px;
+.card:hover {
+    transform: translateY(-8px);
+    background-color: #F2F1ED;
 }
 
-.card-text{
-    font-size: 14px;
-    color: #555;
-    height: 60px;
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 240px;
     overflow: hidden;
 }
 
-.card-body h5:last-of-type{
-    color: #bbb947;
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+.rating-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(250, 249, 246, 0.7);
+    backdrop-filter: blur(20px);
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    margin-top: 10px;
+    color: #1A1C1A;
 }
 
-.btn-primary{
-    background-color: #bbb947;
-    border: none;
-    margin-top: auto;
-    transition: 0.3s;
+.card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
-.btn-primary:hover{
-    background-color: #a1b455;
+.recipe-label {
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #4E635A;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.card-title {
+    font-family: 'Epilogue', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #1A1C1A;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.recipe-info {
+    display: flex;
+    gap: 1rem;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.8rem;
+    color: #5D5E5D;
+    margin-bottom: 1.5rem;
+}
+
+.btn-recipe {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.8rem;
+    border-radius: 0.5rem;
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #FAF9F6;
+    background: linear-gradient(135deg, #9F402D 0%, #E2725B 100%);
+    transition: opacity 0.3s ease;
+}
+
+.btn-recipe:hover {
+    opacity: 0.9;
+    color: #FAF9F6;
 }

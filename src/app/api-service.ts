@@ -1,19 +1,18 @@
-import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';    
+import { HttpClient } from '@angular/common/http';
+import { Injectable, inject } from '@angular/core';
 
 @Injectable({
-  providedIn: 'root',
+  providedIn: 'root'
 })
 export class ApiService {
-  constructor(private http: HttpClient) {}
+  private http = inject(HttpClient);
+  private url = "https://dummyjson.com/recipes";
 
   getProducts() {
-    return this.http.get('https://fakestoreapi.com/products');
-
+    return this.http.get<any>(this.url);
   }
-  
-  getProductsdetails(id: number) {
-    return this.http.get(`https://fakestoreapi.com/products/${id}`);
+
+  getRecipeById(id: number) {
+    return this.http.get<any>(`${this.url}/${id}`);
   }
 }
-

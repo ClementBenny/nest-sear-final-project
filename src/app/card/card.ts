@@ -1,10 +1,11 @@
 import { Component, Input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Router } from 'express';      
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-card',
-  imports: [RouterLink],
+  standalone: true,
+  imports: [RouterLink, CommonModule],
   templateUrl: './card.html',
   styleUrl: './card.css',
 })
